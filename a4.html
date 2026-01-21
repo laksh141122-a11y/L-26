@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>arrow function</h1>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <script>
+        add=(x,y) => x+y;
+        document.getElementById("demo1").innerHTML = add(50,60)
+        sub=(x, y) => x-y;
+        document.getElementById("demo2").innerHTML = sub(70, 60)
+        mul=(x, y) => x*y;
+        document.getElementById("demo3").innerHTML = mul(90, 60)
+        div=(x, y) => x/y;
+        document.getElementById("demo4").innerHTML = div(360, 60)
+    </script>
+</body>
+</html>

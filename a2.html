@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>search and type conversion</h1>
+    <p id="r1"></p>
+    <p id="r2"></p>
+    <script>
+        var text="hello ,my name is Laksh raj"
+        var pos=text.search("Laksh")
+        document.getElementById("r1").innerHTML=pos
+        var newText=text.replace("hello","hi")
+        document.getElementById("r2").innerHTML = newText
+    </script>
+</body>
+</html>
